@@ -1,0 +1,15 @@
+C:\Users\viola\source\repos\C#_Homework10\C#_Homework10\bin\Debug\net10.0\C#_Homework10.exe
+C:\Users\viola\source\repos\C#_Homework10\C#_Homework10\bin\Debug\net10.0\C#_Homework10.deps.json
+C:\Users\viola\source\repos\C#_Homework10\C#_Homework10\bin\Debug\net10.0\C#_Homework10.runtimeconfig.json
+C:\Users\viola\source\repos\C#_Homework10\C#_Homework10\bin\Debug\net10.0\C#_Homework10.dll
+C:\Users\viola\source\repos\C#_Homework10\C#_Homework10\bin\Debug\net10.0\C#_Homework10.pdb
+C:\Users\viola\source\repos\C#_Homework10\C#_Homework10\obj\Debug\net10.0\C#_Homework10.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\viola\source\repos\C#_Homework10\C#_Homework10\obj\Debug\net10.0\C#_Homework10.AssemblyInfoInputs.cache
+C:\Users\viola\source\repos\C#_Homework10\C#_Homework10\obj\Debug\net10.0\C#_Homework10.AssemblyInfo.cs
+C:\Users\viola\source\repos\C#_Homework10\C#_Homework10\obj\Debug\net10.0\C#_Homework10.csproj.CoreCompileInputs.cache
+C:\Users\viola\source\repos\C#_Homework10\C#_Homework10\obj\Debug\net10.0\C#_Homework10.sourcelink.json
+C:\Users\viola\source\repos\C#_Homework10\C#_Homework10\obj\Debug\net10.0\C#_Homework10.dll
+C:\Users\viola\source\repos\C#_Homework10\C#_Homework10\obj\Debug\net10.0\refint\C#_Homework10.dll
+C:\Users\viola\source\repos\C#_Homework10\C#_Homework10\obj\Debug\net10.0\C#_Homework10.pdb
+C:\Users\viola\source\repos\C#_Homework10\C#_Homework10\obj\Debug\net10.0\C#_Homework10.genruntimeconfig.cache
+C:\Users\viola\source\repos\C#_Homework10\C#_Homework10\obj\Debug\net10.0\ref\C#_Homework10.dll
